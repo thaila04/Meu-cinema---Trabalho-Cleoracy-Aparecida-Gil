@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Cinema</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="logo">🎬 Meu <span>Cinema</span></div>
+    <ul>
+      <li><a href="index.html">Filmes</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Entre em <span>Contato</span></h1>
+    <p>Tem uma sugestão de filme ou quer bater papo sobre cinema? Manda uma mensagem!</p>
+  </div>
+
+  <div class="form-wrapper">
+
+    <div class="form-box" id="formulario">
+      <form onsubmit="enviarMensagem(event)">
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" required />
+        </div>
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+        </div>
+        <button type="submit">✉️ Enviar Mensagem</button>
+      </form>
+    </div>
+
+    <div id="sucesso">
+      <div class="icone">✅</div>
+      <h2>Mensagem Enviada!</h2>
+      <p id="texto-sucesso"></p>
+      <a href="contato.html">Enviar outra mensagem</a>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 — Meu Cinema · Feito com ❤️ para os amantes de cinema
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

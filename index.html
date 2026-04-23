@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Cinema</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="logo">🎬 Meu <span>Cinema</span></div>
+    <ul>
+      <li><a href="index.html">Filmes</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h1>Meus Filmes <span>Favoritos</span></h1>
+    <p>Uma seleção especial dos filmes que marcaram minha vida.</p>
+
+    <div class="busca-wrapper">
+      <input
+        type="text"
+        id="busca"
+        placeholder="🔍 Buscar filme pelo título..."
+        oninput="buscarFilme()"
+      />
+    </div>
+  </div>
+
+  <section class="filmes-section">
+    <h2>Em Cartaz</h2>
+    <div class="grid" id="grid">
+
+      <div class="card" onclick="curtir('O Poderoso Chefão')">
+        <img src="https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg" alt="O Poderoso Chefão" />
+        <div class="card-info">
+          <h3>O Poderoso Chefão</h3>
+          <div class="meta"><span>1972</span><span>·</span><span class="rating">★ 9.2</span></div>
+        </div>
+      </div>
+
+      <div class="card" onclick="curtir('Interestelar')">
+        <img src="https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg" alt="Interestelar" />
+        <div class="card-info">
+          <h3>Interestelar</h3>
+          <div class="meta"><span>2014</span><span>·</span><span class="rating">★ 8.7</span></div>
+        </div>
+      </div>
+
+      <div class="card" onclick="curtir('Pulp Fiction')">
+        <img src="https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg" alt="Pulp Fiction" />
+        <div class="card-info">
+          <h3>Pulp Fiction</h3>
+          <div class="meta"><span>1994</span><span>·</span><span class="rating">★ 8.9</span></div>
+        </div>
+      </div>
+
+      <div class="card" onclick="curtir('A Origem')">
+        <img src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg" alt="A Origem" />
+        <div class="card-info">
+          <h3>A Origem</h3>
+          <div class="meta"><span>2010</span><span>·</span><span class="rating">★ 8.8</span></div>
+        </div>
+      </div>
+
+      <div class="card" onclick="curtir('O Cavaleiro das Trevas')">
+        <img src="https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg" alt="O Cavaleiro das Trevas" />
+        <div class="card-info">
+          <h3>O Cavaleiro das Trevas</h3>
+          <div class="meta"><span>2008</span><span>·</span><span class="rating">★ 9.0</span></div>
+        </div>
+      </div>
+
+      <div class="card" onclick="curtir('Clube da Luta')">
+        <img src="https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg" alt="Clube da Luta" />
+        <div class="card-info">
+          <h3>Clube da Luta</h3>
+          <div class="meta"><span>1999</span><span>·</span><span class="rating">★ 8.8</span></div>
+        </div>
+      </div>
+
+      <p id="sem-resultado">Nenhum filme encontrado. 🎬</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 — Meu Cinema · Feito por Thaila Abreu Del Moura
+  </footer>
+
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
